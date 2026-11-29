@@ -1,0 +1,8 @@
+# מתמזג לתוך quartz.config.yaml של הבסיס (plugins ממוזג לפי source).
+plugins:
+  # תיבות ההבלטה של Callout Studio: הצבעים והאייקונים של התיבות בעברית
+  # ([!הגדרה], [!אמלק], [!מלכודת], [!פלשבק]...). ההגדרות שלו בעמוד
+  # content/callout-studio-quartz.md (draft, לא מופיע באתר), אותו קובץ כמו בקורס
+  # אלגוריתמים.
+  - source: "github:Callout-Studio/quartz"
+    enabled: true
