@@ -2,7 +2,6 @@
 publish: true
 url: 05-pytorch-networks/21-mini-batches
 description: "אותו מתכון, לבעיית רגרסיה: מחירי בתים בקליפורניה עם רשת שלמה, MSELoss, ואימון באצוות קטנות (Mini-batches) עם DataLoader."
-old_url: 05-pytorch-networks/02-mini-batches
 ---
 # חלק 21: Mini-batches ורגרסיה
 

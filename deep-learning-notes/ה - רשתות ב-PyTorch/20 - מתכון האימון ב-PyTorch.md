@@ -2,7 +2,6 @@
 publish: true
 url: 05-pytorch-networks/20-the-training-recipe
 description: "מה PyTorch עושה במקומנו: nn.Module, nn.Linear, Autograd ואופטימייזר. הכנת הדאטה, רשת MLP, ולולאת האימון בארבעה צעדים, על דאטהסט Iris."
-old_url: 05-pytorch-networks/01-the-training-recipe
 ---
 # חלק 20: מתכון האימון ב-PyTorch
 

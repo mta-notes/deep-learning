@@ -2,7 +2,6 @@
 publish: true
 url: 04-from-scratch/19-vectorization
 description: "למה לא כותבים לולאות: וקטוריזציה ופי 100 עד פי 7,000 מהירות. @ מול *, Broadcasting, המלכודת של וקטורים חד-ממדיים, וטיפים למימוש נכון."
-old_url: 04-from-scratch/05-vectorization
 ---
 # חלק 19: וקטוריזציה ו-Broadcasting
 

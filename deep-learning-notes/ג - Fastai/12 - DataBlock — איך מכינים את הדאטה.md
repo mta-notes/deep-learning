@@ -2,7 +2,6 @@
 publish: true
 url: 03-fastai/12-datablock
 description: "שכבות האבסטרקציה של הדאטה ב-Fastai, ובניית DataBlock צעד אחרי צעד על דאטהסט החתולים והכלבים (Oxford-IIIT Pet)."
-old_url: 03-fastai/03-datablock
 ---
 # חלק 12: DataBlock: איך מכינים את הדאטה
 

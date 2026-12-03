@@ -2,7 +2,6 @@
 publish: true
 url: 05-pytorch-networks/22-mnist
 description: "זיהוי ספרות בכתב יד: MLP שמשטח את התמונה מול רשת קונבולוציה ששומרת על המבנה שלה. 96.7% מול 98.7%, וניתוח הטעויות."
-old_url: 05-pytorch-networks/03-mnist
 ---
 # חלק 22: MNIST: ‏MLP מול CNN
 

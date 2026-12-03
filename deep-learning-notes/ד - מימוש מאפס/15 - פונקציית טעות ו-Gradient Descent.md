@@ -2,7 +2,6 @@
 publish: true
 url: 04-from-scratch/15-gradient-descent
 description: "איך האלגוריתם יודע לאן לזוז: פונקציית הטעות MSE, הרעיון של Gradient Descent, הנגזרות של נוירון אחד, ולולאת האימון."
-old_url: 04-from-scratch/01-gradient-descent
 ---
 # חלק 15: פונקציית טעות ו-Gradient Descent
 

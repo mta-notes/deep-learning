@@ -2,7 +2,6 @@
 publish: true
 url: 02-neural-networks/09-llm
 description: "LLM דרך מודל הלמידה: רשת שמנבאת את הטוקן הבא. מה קורה לטקסט שמקלידים (טוקנים, Embeddings, Transformer), ואשליית האדם."
-old_url: 02-neural-networks/03-llm
 ---
 # חלק 9: מודלי שפה גדולים (LLM)
 

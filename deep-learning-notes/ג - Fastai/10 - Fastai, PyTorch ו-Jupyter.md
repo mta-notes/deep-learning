@@ -2,7 +2,6 @@
 publish: true
 url: 03-fastai/10-fastai-and-pytorch
 description: "גישת Top-down של הקורס, שכבות הכלים מ-PyTorch ועד Fastai, למה Fastai, ועבודה ב-Jupyter Notebook."
-old_url: 03-fastai/01-fastai-and-pytorch
 ---
 # חלק 10: Fastai, PyTorch ו-Jupyter
 
