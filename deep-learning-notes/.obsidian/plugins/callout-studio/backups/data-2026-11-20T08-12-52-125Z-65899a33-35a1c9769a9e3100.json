@@ -1,0 +1,369 @@
+{
+  "version": 5,
+  "callouts": [
+    {
+      "aliases": [],
+      "builtIn": false,
+      "colorDark": "#027aff",
+      "colorLight": "#086ddd",
+      "defaultFolded": false,
+      "displayName": "אלגוריתם",
+      "foldable": false,
+      "icon": {
+        "type": "lucide",
+        "value": "pencil"
+      },
+      "id": "אלגוריתם",
+      "source": "fallback"
+    },
+    {
+      "aliases": [],
+      "builtIn": false,
+      "colorDark": "#027aff",
+      "colorLight": "#086ddd",
+      "defaultFolded": false,
+      "displayName": "אמלק",
+      "foldable": false,
+      "icon": {
+        "type": "lucide",
+        "value": "pencil"
+      },
+      "id": "אמלק",
+      "source": "fallback"
+    },
+    {
+      "aliases": [],
+      "builtIn": false,
+      "colorDark": "#027aff",
+      "colorLight": "#086ddd",
+      "defaultFolded": false,
+      "displayName": "דוגמה נגדית",
+      "foldable": false,
+      "icon": {
+        "type": "lucide",
+        "value": "pencil"
+      },
+      "id": "דוגמה נגדית",
+      "source": "fallback"
+    },
+    {
+      "aliases": [],
+      "builtIn": false,
+      "colorDark": "#027aff",
+      "colorLight": "#086ddd",
+      "defaultFolded": false,
+      "displayName": "הגדרה",
+      "foldable": false,
+      "icon": {
+        "type": "lucide",
+        "value": "pencil"
+      },
+      "id": "הגדרה",
+      "source": "fallback"
+    },
+    {
+      "aliases": [],
+      "builtIn": false,
+      "colorDark": "#027aff",
+      "colorLight": "#086ddd",
+      "defaultFolded": false,
+      "displayName": "הוכחה",
+      "foldable": false,
+      "icon": {
+        "type": "lucide",
+        "value": "pencil"
+      },
+      "id": "הוכחה",
+      "source": "fallback"
+    },
+    {
+      "aliases": [],
+      "builtIn": false,
+      "colorDark": "#027aff",
+      "colorLight": "#086ddd",
+      "defaultFolded": false,
+      "displayName": "טענה",
+      "foldable": false,
+      "icon": {
+        "type": "lucide",
+        "value": "pencil"
+      },
+      "id": "טענה",
+      "source": "fallback"
+    },
+    {
+      "aliases": [],
+      "builtIn": false,
+      "colorDark": "#027aff",
+      "colorLight": "#086ddd",
+      "defaultFolded": false,
+      "displayName": "למבחן",
+      "foldable": false,
+      "icon": {
+        "type": "lucide",
+        "value": "pencil"
+      },
+      "id": "למבחן",
+      "source": "fallback"
+    },
+    {
+      "aliases": [],
+      "builtIn": false,
+      "colorDark": "#027aff",
+      "colorLight": "#086ddd",
+      "defaultFolded": false,
+      "displayName": "למה",
+      "foldable": false,
+      "icon": {
+        "type": "lucide",
+        "value": "pencil"
+      },
+      "id": "למה",
+      "source": "fallback"
+    },
+    {
+      "aliases": [],
+      "builtIn": false,
+      "colorDark": "#027aff",
+      "colorLight": "#086ddd",
+      "defaultFolded": false,
+      "displayName": "מלכודת",
+      "foldable": false,
+      "icon": {
+        "type": "lucide",
+        "value": "pencil"
+      },
+      "id": "מלכודת",
+      "source": "fallback"
+    },
+    {
+      "aliases": [],
+      "builtIn": false,
+      "colorDark": "#027aff",
+      "colorLight": "#086ddd",
+      "defaultFolded": false,
+      "displayName": "משפט",
+      "foldable": false,
+      "icon": {
+        "type": "lucide",
+        "value": "pencil"
+      },
+      "id": "משפט",
+      "source": "fallback"
+    },
+    {
+      "aliases": [],
+      "builtIn": false,
+      "colorDark": "#027aff",
+      "colorLight": "#086ddd",
+      "defaultFolded": false,
+      "displayName": "סיבוכיות",
+      "foldable": false,
+      "icon": {
+        "type": "lucide",
+        "value": "pencil"
+      },
+      "id": "סיבוכיות",
+      "source": "fallback"
+    },
+    {
+      "aliases": [],
+      "builtIn": false,
+      "colorDark": "#027aff",
+      "colorLight": "#086ddd",
+      "defaultFolded": false,
+      "displayName": "פלשבק",
+      "foldable": false,
+      "icon": {
+        "type": "lucide",
+        "value": "pencil"
+      },
+      "id": "פלשבק",
+      "source": "fallback"
+    },
+    {
+      "aliases": [],
+      "builtIn": false,
+      "colorDark": "#027aff",
+      "colorLight": "#086ddd",
+      "defaultFolded": false,
+      "displayName": "שאלה",
+      "foldable": false,
+      "icon": {
+        "type": "lucide",
+        "value": "pencil"
+      },
+      "id": "שאלה",
+      "source": "fallback"
+    },
+    {
+      "aliases": [],
+      "builtIn": false,
+      "colorDark": "#027aff",
+      "colorLight": "#086ddd",
+      "defaultFolded": false,
+      "displayName": "תשובה",
+      "foldable": false,
+      "icon": {
+        "type": "lucide",
+        "value": "pencil"
+      },
+      "id": "תשובה",
+      "source": "fallback"
+    }
+  ],
+  "settings": {
+    "globalStyle": {
+      "borderSides": {
+        "top": false,
+        "right": false,
+        "bottom": false,
+        "left": false
+      },
+      "borderWidth": 2.5,
+      "titleScale": 1,
+      "contentScale": 1,
+      "borderRadius": 4,
+      "alignContentWithTitle": false,
+      "heading": {
+        "borderSides": {
+          "top": false,
+          "right": false,
+          "bottom": false,
+          "left": false
+        },
+        "borderWidth": 1.5,
+        "borderRadius": 4,
+        "paddingTop": 0.25,
+        "paddingBottom": 0.25,
+        "marginTop": 0.5
+      },
+      "inline": {
+        "borderSides": {
+          "top": false,
+          "right": false,
+          "bottom": false,
+          "left": false
+        },
+        "borderWidth": 1.5,
+        "borderRadius": 16,
+        "fontScale": 1
+      }
+    },
+    "contextMenu": {
+      "enabled": true,
+      "items": {
+        "regular": [
+          {
+            "id": "copyMarkdown",
+            "enabled": true
+          },
+          {
+            "id": "foldDefaults",
+            "enabled": true
+          },
+          {
+            "id": "edit",
+            "enabled": true
+          },
+          {
+            "id": "openSettings",
+            "enabled": true
+          }
+        ],
+        "heading": [
+          {
+            "id": "cutSection",
+            "enabled": true
+          },
+          {
+            "id": "copySection",
+            "enabled": true
+          },
+          {
+            "id": "deleteSection",
+            "enabled": true
+          },
+          {
+            "id": "edit",
+            "enabled": true
+          },
+          {
+            "id": "openSettings",
+            "enabled": true
+          }
+        ],
+        "inline": [
+          {
+            "id": "edit",
+            "enabled": true
+          },
+          {
+            "id": "openSettings",
+            "enabled": true
+          }
+        ]
+      }
+    },
+    "autocomplete": {
+      "enabled": true
+    },
+    "suggestions": {
+      "callouts": true,
+      "themeCallouts": true,
+      "metadata": true,
+      "themeMetadata": true,
+      "metadataWords": []
+    },
+    "iconSources": {
+      "materialStyleDefault": "rounded",
+      "materialWeightDefault": 300,
+      "lastCategory": {
+        "material": ""
+      },
+      "lastEmojiSkinTone": 0
+    },
+    "iconLibraries": {
+      "order": [],
+      "hidden": []
+    },
+    "headingCallouts": {
+      "enabled": true,
+      "refCleanTitles": true,
+      "refShowIcon": true,
+      "showFoldArrow": true
+    },
+    "inlineCallouts": {
+      "enabled": true,
+      "allowContent": true
+    },
+    "metadataColors": {
+      "enabled": true
+    },
+    "themeCalloutStyles": {
+      "enabled": true
+    },
+    "welcomeSeen": false,
+    "competitorImportBannerHandled": false,
+    "fallbackCalloutId": "note",
+    "language": "auto",
+    "customPalettes": [
+      {
+        "id": "cp-mvv0ogg6-b0onbt",
+        "name": "test",
+        "colorLight": "#000000",
+        "colorDark": "#666666",
+        "bgColorLight": "#e6e6e6",
+        "bgColorDark": "#191919",
+        "textColorLight": "#1a1a1a",
+        "textColorDark": "#e0e0e0",
+        "bgIntensity": 0.1,
+        "baseColor": "#000000"
+      }
+    ],
+    "userImages": [],
+    "customCommands": [],
+    "disabledFixedCommands": [],
+    "quickInsertSource": "all"
+  }
+}
