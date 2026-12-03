@@ -1,14 +1,16 @@
 ---
 title: "Mini-batches ורגרסיה"
 group: "רשתות ב-PyTorch"
+topic: 5
 description: "אותו מתכון, לבעיית רגרסיה: מחירי בתים בקליפורניה עם רשת שלמה, MSELoss, ואימון באצוות קטנות (Mini-batches) עם DataLoader."
+aliases: ["05-pytorch-networks/02-mini-batches"]
 ---
 
-אותו [[05-pytorch-networks/01-the-training-recipe|מתכון אימון]], עם שני שינויים: הבעיה היא **רגרסיה** ולא סיווג, והאימון נעשה ב**אצוות קטנות**.
+אותו [[05-pytorch-networks/20-the-training-recipe|מתכון אימון]], עם שני שינויים: הבעיה היא **רגרסיה** ולא סיווג, והאימון נעשה ב**אצוות קטנות**.
 
 ## 2.1 רגרסיה עם רשת
 
-הדאטהסט הוא **California Housing**, אותו אחד ש[[04-from-scratch/02-linear-regression#2.4 דאטה אמיתי: מחירי בתים|מימשנו מאפס עם נוירון אחד]]: 8 תכונות, ומחיר בית חציוני לחזות. הפעם, עם רשת שלמה:
+הדאטהסט הוא **California Housing**, אותו אחד ש[[04-from-scratch/16-linear-regression#2.4 דאטה אמיתי: מחירי בתים|מימשנו מאפס עם נוירון אחד]]: 8 תכונות, ומחיר בית חציוני לחזות. הפעם, עם רשת שלמה:
 
 ```python
 class CaliforniaHousingFFNN(nn.Module):
@@ -70,7 +72,7 @@ for epoch in range(1, epochs + 1):
 2. **יותר עדכונים:** 16,512 דוגמאות באצוות של 64 הן 258 עדכונים בכל Epoch, במקום עדכון אחד.
 3. זה בדיוק "בחר דוגמה (או קבוצה) אקראית" של [[01-foundations/03-the-learning-model#3.4 איך האלגוריתם מחפש|אלגוריתם הלמידה]]. כל אצווה נותנת הערכה קצת רועשת של הגרדיאנט האמיתי, וזה מספיק כדי להתקדם בכיוון הנכון.
 
-גם ב-Fastai יש את אותו הדבר: ה-`DataLoaders` של [[03-fastai/03-datablock|DataBlock]] מקבצים לאצוות.
+גם ב-Fastai יש את אותו הדבר: ה-`DataLoaders` של [[03-fastai/12-datablock|DataBlock]] מקבצים לאצוות.
 
 ## 2.3 התוצאה
 
@@ -84,7 +86,7 @@ for epoch in range(1, epochs + 1):
 | 20 | 0.2901 | 0.2997 |
 | 25 | 0.2809 | 0.3120 |
 
-שימו לב לשורה האחרונה: טעות האימון **ממשיכה לרדת**, אבל טעות הבדיקה **עלתה** קצת. זה הסימן הראשון ל[[01-foundations/06-data-and-generalization#6.3 מרחב ההיפותזות: פשוט מדי או מסובך מדי|Overfitting]], ובדיוק בשביל זה [[04-from-scratch/03-hyperparameters#3.4 אימון מול בדיקה (Training vs. Testing)|עוקבים אחרי שתיהן]].
+שימו לב לשורה האחרונה: טעות האימון **ממשיכה לרדת**, אבל טעות הבדיקה **עלתה** קצת. זה הסימן הראשון ל[[01-foundations/06-data-and-generalization#6.3 מרחב ההיפותזות: פשוט מדי או מסובך מדי|Overfitting]], ובדיוק בשביל זה [[04-from-scratch/17-hyperparameters#3.4 אימון מול בדיקה (Training vs. Testing)|עוקבים אחרי שתיהן]].
 
 **חזוי מול אמיתי:** גרף פיזור שבו כל נקודה היא בית, ציר אחד המחיר האמיתי והשני החזוי. מודל מושלם היה שם את כל הנקודות על הקו $y = x$. ככל שהענן צמוד יותר לקו, המודל טוב יותר.
 
@@ -96,7 +98,7 @@ for epoch in range(1, epochs + 1):
 
 ## ראו גם
 
-- [[04-from-scratch/02-linear-regression|רגרסיה עם נוירון אחד]]: אותו דאטהסט, מאפס.
-- [[05-pytorch-networks/01-the-training-recipe|מתכון האימון]]: הלולאה הבסיסית.
-- [[05-pytorch-networks/03-mnist|MNIST]]: אצוות של תמונות.
-- [[04-from-scratch/05-vectorization|וקטוריזציה]]: למה מעבירים אצווה שלמה בבת אחת.
+- [[04-from-scratch/16-linear-regression|רגרסיה עם נוירון אחד]]: אותו דאטהסט, מאפס.
+- [[05-pytorch-networks/20-the-training-recipe|מתכון האימון]]: הלולאה הבסיסית.
+- [[05-pytorch-networks/22-mnist|MNIST]]: אצוות של תמונות.
+- [[04-from-scratch/19-vectorization|וקטוריזציה]]: למה מעבירים אצווה שלמה בבת אחת.

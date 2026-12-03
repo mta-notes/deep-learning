@@ -1,10 +1,12 @@
 ---
 title: "DataBlock: איך מכינים את הדאטה"
 group: "Fastai"
+topic: 3
 description: "שכבות האבסטרקציה של הדאטה ב-Fastai, ובניית DataBlock צעד אחרי צעד על דאטהסט החתולים והכלבים (Oxford-IIIT Pet)."
+aliases: ["03-fastai/03-datablock"]
 ---
 
-ב[[03-fastai/02-is-it-a-bird#2.3 הכנת הדאטה: DataBlock|המודל הראשון]] כתבנו DataBlock שלם בבת אחת. כאן נבנה אותו **צעד אחרי צעד**, כדי לראות מה כל חלק עושה. הדוגמה מהמדריך של Fastai: להבדיל בין חתולים לכלבים.
+ב[[03-fastai/11-is-it-a-bird#2.3 הכנת הדאטה: DataBlock|המודל הראשון]] כתבנו DataBlock שלם בבת אחת. כאן נבנה אותו **צעד אחרי צעד**, כדי לראות מה כל חלק עושה. הדוגמה מהמדריך של Fastai: להבדיל בין חתולים לכלבים.
 
 ## 3.1 ארבע רמות
 
@@ -103,7 +105,7 @@ fnames = get_image_files(path/"images")       # רשימת כל נתיבי הת�
 
 ## 3.4 בחזרה לציפורים
 
-עכשיו אפשר לקרוא את ה-DataBlock של [[03-fastai/02-is-it-a-bird|הציפורים]] כמו משפט: הקלט תמונה והפלט קטגוריה; הפריטים הם כל קובצי התמונה; 20% לאימות, עם `seed=42` כדי שהחלוקה תהיה זהה בכל הרצה; התווית היא **שם התיקייה** (`parent_label`, במקום `label_func`); וכל תמונה "נמעכת" ל-192 על 192 (`method='squish'`).
+עכשיו אפשר לקרוא את ה-DataBlock של [[03-fastai/11-is-it-a-bird|הציפורים]] כמו משפט: הקלט תמונה והפלט קטגוריה; הפריטים הם כל קובצי התמונה; 20% לאימות, עם `seed=42` כדי שהחלוקה תהיה זהה בכל הרצה; התווית היא **שם התיקייה** (`parent_label`, במקום `label_func`); וכל תמונה "נמעכת" ל-192 על 192 (`method='squish'`).
 
 > [!אמלק] אמל"ק
 > - **DataBlock = תבנית** שמתארת איך לבנות את הדאטה. מעליה Datasets (זוגות קלט-תווית), ומעליהם DataLoaders (אצוות, GPU).
@@ -112,7 +114,7 @@ fnames = get_image_files(path/"images")       # רשימת כל נתיבי הת�
 
 ## ראו גם
 
-- [[03-fastai/02-is-it-a-bird|ציפור או לא]]: ה-DataBlock בתוך מודל שלם.
+- [[03-fastai/11-is-it-a-bird|ציפור או לא]]: ה-DataBlock בתוך מודל שלם.
 - [[01-foundations/06-data-and-generalization#6.4 Training, Validation, Test|Training, Validation, Test]]: למה צריך `splitter`.
-- [[05-pytorch-networks/02-mini-batches|Mini-batches]]: אותו רעיון של אצוות, ב-PyTorch עם `DataLoader`.
+- [[05-pytorch-networks/21-mini-batches|Mini-batches]]: אותו רעיון של אצוות, ב-PyTorch עם `DataLoader`.
 - [[01-foundations/05-representation|עניין הייצוג]]: התמונה הופכת לטנזור, והתווית למספר.

@@ -1,7 +1,9 @@
 ---
 title: "בחירת מודל וסגמנטציה"
 group: "Fastai"
+topic: 3
 description: "Learner, ספריית timm, איך בוחרים ארכיטקטורה (דיוק מול מהירות), וסגמנטציה: סיווג של כל פיקסל במקום של כל התמונה."
+aliases: ["03-fastai/04-choosing-a-model"]
 ---
 
 ## 4.1 Learner
@@ -9,7 +11,7 @@ description: "Learner, ספריית timm, איך בוחרים ארכיטקטור
 > [!הגדרה] Learner
 > האובייקט של Fastai שמחבר את כל מה שצריך לאימון: **הדאטה** (`dls`), **המודל** (ארכיטקטורה, כמו `resnet18`), ו**המדדים** להצגה (`metrics`). עליו קוראים ל-`fine_tune` ול-`predict`.
 
-ב[[03-fastai/02-is-it-a-bird#2.4 אימון|מודל הציפורים]] בחרנו `resnet18`. אבל למה דווקא היא?
+ב[[03-fastai/11-is-it-a-bird#2.4 אימון|מודל הציפורים]] בחרנו `resnet18`. אבל למה דווקא היא?
 
 ## 4.2 בוחרים ארכיטקטורה
 
@@ -49,6 +51,6 @@ description: "Learner, ספריית timm, איך בוחרים ארכיטקטור
 
 ## ראו גם
 
-- [[02-neural-networks/01-from-neuron-to-network#1.3 ארכיטקטורה|ארכיטקטורה]]: מה זה בכלל.
-- [[03-fastai/02-is-it-a-bird|ציפור או לא]]: `vision_learner` עם `resnet18`.
-- [[05-pytorch-networks/03-mnist|MNIST]]: רשת קונבולוציה קטנה, שנבנית ביד.
+- [[02-neural-networks/07-from-neuron-to-network#1.3 ארכיטקטורה|ארכיטקטורה]]: מה זה בכלל.
+- [[03-fastai/11-is-it-a-bird|ציפור או לא]]: `vision_learner` עם `resnet18`.
+- [[05-pytorch-networks/22-mnist|MNIST]]: רשת קונבולוציה קטנה, שנבנית ביד.

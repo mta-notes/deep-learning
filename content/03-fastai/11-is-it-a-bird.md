@@ -1,7 +1,9 @@
 ---
 title: "המודל הראשון: ציפור או לא"
 group: "Fastai"
+topic: 3
 description: "המטרה של רוזנבלט מ-1957, היום, בכמה שורות Fastai: איסוף תמונות, ניקוי, DataBlock, אימון של resnet18 וחיזוי."
+aliases: ["03-fastai/02-is-it-a-bird"]
 ---
 
 ב-1957 [[01-foundations/02-the-artificial-neuron#2.2 הרעיון של רוזנבלט: לחפש נוירון|רוזנבלט רצה מכונה]] שמבדילה בין תמונות של ציפורים לתמונות של יער. היום עושים את זה בכמה שורות, בארבעה שלבים:
@@ -70,7 +72,7 @@ dls = DataBlock(
 dls.show_batch(max_n=6)
 ```
 
-כל פרמטר עונה על שאלה אחת. הפירוט המלא, צעד אחרי צעד, ב[[03-fastai/03-datablock|DataBlock]].
+כל פרמטר עונה על שאלה אחת. הפירוט המלא, צעד אחרי צעד, ב[[03-fastai/12-datablock|DataBlock]].
 
 ## 2.4 אימון
 
@@ -79,7 +81,7 @@ learn = vision_learner(dls, resnet18, metrics=error_rate)
 learn.fine_tune(3)
 ```
 
-- `vision_learner` מחבר את הדאטה (`dls`), ארכיטקטורה (`resnet18`, [[02-neural-networks/01-from-neuron-to-network#1.3 ארכיטקטורה|רשת]] לתמונות), ומדד להצגה (`error_rate`, אחוז הטעויות על סט האימות).
+- `vision_learner` מחבר את הדאטה (`dls`), ארכיטקטורה (`resnet18`, [[02-neural-networks/07-from-neuron-to-network#1.3 ארכיטקטורה|רשת]] לתמונות), ומדד להצגה (`error_rate`, אחוז הטעויות על סט האימות).
 - `fine_tune(3)` מאמן.
 
 | epoch | train_loss | valid_loss | error_rate |
@@ -114,7 +116,7 @@ print(f"Probability it's a bird: {probs[0]:.4f}")
 
 ## ראו גם
 
-- [[03-fastai/03-datablock|DataBlock]]: כל פרמטר, צעד אחרי צעד.
-- [[03-fastai/04-choosing-a-model|בחירת מודל]]: למה `resnet18`, ומה עוד אפשר.
+- [[03-fastai/12-datablock|DataBlock]]: כל פרמטר, צעד אחרי צעד.
+- [[03-fastai/13-choosing-a-model|בחירת מודל]]: למה `resnet18`, ומה עוד אפשר.
 - [[01-foundations/06-data-and-generalization#6.4 Training, Validation, Test|Training, Validation, Test]]: מה זה `valid_loss`.
-- [[03-fastai/05-exercise-1|תרגיל 1]]: עכשיו עם בעיה משלכם.
+- [[03-fastai/14-exercise-1|תרגיל 1]]: עכשיו עם בעיה משלכם.

@@ -1,7 +1,9 @@
 ---
 title: "MNIST: ‏MLP מול CNN"
 group: "רשתות ב-PyTorch"
+topic: 5
 description: "זיהוי ספרות בכתב יד: MLP שמשטח את התמונה מול רשת קונבולוציה ששומרת על המבנה שלה. 96.7% מול 98.7%, וניתוח הטעויות."
+aliases: ["05-pytorch-networks/03-mnist"]
 ---
 
 ## 3.1 הדאטה
@@ -20,9 +22,9 @@ train_loader = DataLoader(train_dataset, batch_size=128, shuffle=True)
 test_loader = DataLoader(test_dataset, batch_size=128, shuffle=False)
 ```
 
-`torchvision` מוריד את הדאטהסט ומפעיל עליו טרנספורמציות, ו-`DataLoader` מחלק ל[[05-pytorch-networks/02-mini-batches|אצוות]] (469 אצוות של 128 באימון).
+`torchvision` מוריד את הדאטהסט ומפעיל עליו טרנספורמציות, ו-`DataLoader` מחלק ל[[05-pytorch-networks/21-mini-batches|אצוות]] (469 אצוות של 128 באימון).
 
-ההמשך הוא [[05-pytorch-networks/01-the-training-recipe|אותו מתכון]] בדיוק: `CrossEntropyLoss`, `Adam` עם `lr=0.001`, ולולאת ארבעת הצעדים. מה שמשתנה הוא **הרשת**, ושם מעניין להשוות.
+ההמשך הוא [[05-pytorch-networks/20-the-training-recipe|אותו מתכון]] בדיוק: `CrossEntropyLoss`, `Adam` עם `lr=0.001`, ולולאת ארבעת הצעדים. מה שמשתנה הוא **הרשת**, ושם מעניין להשוות.
 
 ## 3.2 ניסיון ראשון: MLP
 
@@ -114,6 +116,6 @@ flowchart LR
 ## ראו גם
 
 - [[01-foundations/05-representation|עניין הייצוג]]: למה שמירה על המבנה חשובה.
-- [[02-neural-networks/01-from-neuron-to-network#1.3 ארכיטקטורה|ארכיטקטורה]]: עוד סוגי רשתות.
-- [[03-fastai/04-choosing-a-model|בחירת מודל]]: רשתות קונבולוציה גדולות ומאומנות מראש, כמו `resnet18`.
-- [[05-pytorch-networks/01-the-training-recipe|מתכון האימון]]: הלולאה שמאמנת את שתי הרשתות.
+- [[02-neural-networks/07-from-neuron-to-network#1.3 ארכיטקטורה|ארכיטקטורה]]: עוד סוגי רשתות.
+- [[03-fastai/13-choosing-a-model|בחירת מודל]]: רשתות קונבולוציה גדולות ומאומנות מראש, כמו `resnet18`.
+- [[05-pytorch-networks/20-the-training-recipe|מתכון האימון]]: הלולאה שמאמנת את שתי הרשתות.

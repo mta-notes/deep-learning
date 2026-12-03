@@ -1,7 +1,9 @@
 ---
 title: "מודלי שפה גדולים (LLM)"
 group: "רשתות נוירונים"
+topic: 2
 description: "LLM דרך מודל הלמידה: רשת שמנבאת את הטוקן הבא. מה קורה לטקסט שמקלידים (טוקנים, Embeddings, Transformer), ואשליית האדם."
+aliases: ["02-neural-networks/03-llm"]
 ---
 
 ## 3.1 עוד מקרה פרטי של מודל הלמידה
@@ -14,7 +16,7 @@ description: "LLM דרך מודל הלמידה: רשת שמנבאת את הטו�
 | מרכיב | ב-LLM |
 | --- | --- |
 | הקלט והפלט | טקסט ← הטוקן הבא |
-| משפחת ההיפותזות | [[02-neural-networks/01-from-neuron-to-network\|רשתות נוירונים עמוקות]] (ארכיטקטורת Transformer) |
+| משפחת ההיפותזות | [[02-neural-networks/07-from-neuron-to-network\|רשתות נוירונים עמוקות]] (ארכיטקטורת Transformer) |
 | הדאטה | כמויות עצומות של טקסט, שבו התשובה הנכונה היא פשוט המילה הבאה |
 
 כדי לענות על שאלה, המודל מנבא טוקן אחד, מוסיף אותו לקלט, מנבא את הבא, וכן הלאה.
@@ -77,5 +79,5 @@ flowchart TD
 ## ראו גם
 
 - [[01-foundations/05-representation|עניין הייצוג]]: למה הכול חייב להיות מספרים.
-- [[02-neural-networks/01-from-neuron-to-network#1.3 ארכיטקטורה|ארכיטקטורה]]: Feed-Forward, RNN ו-Transformers.
+- [[02-neural-networks/07-from-neuron-to-network#1.3 ארכיטקטורה|ארכיטקטורה]]: Feed-Forward, RNN ו-Transformers.
 - [[01-foundations/06-data-and-generalization|הדאטה וההכללה]]: הטיה מגדרית במודלי שפה.

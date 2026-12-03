@@ -1,7 +1,9 @@
 ---
 title: "תרגיל 1"
 group: "Fastai"
+topic: 3
 description: "התרגיל הראשון: למצוא בעיה משלכם ולפתור אותה עם Fastai. מה נדרש, מה באמת חשוב, ודוגמאות לפרויקטים."
+aliases: ["03-fastai/05-exercise-1"]
 ---
 
 ## 5.1 המשימה
@@ -12,7 +14,7 @@ description: "התרגיל הראשון: למצוא בעיה משלכם ולפת
 > 2. **אמנו מודל**.
 > 3. נסו את המודל על **סט בדיקה** (Test set).
 
-כל הכלים כבר ראינו: [[03-fastai/02-is-it-a-bird|איסוף ואימון]], [[03-fastai/03-datablock|DataBlock]], ו[[03-fastai/04-choosing-a-model|בחירת מודל]].
+כל הכלים כבר ראינו: [[03-fastai/11-is-it-a-bird|איסוף ואימון]], [[03-fastai/12-datablock|DataBlock]], ו[[03-fastai/13-choosing-a-model|בחירת מודל]].
 
 ## 5.2 מה באמת חשוב
 
@@ -48,6 +50,6 @@ description: "התרגיל הראשון: למצוא בעיה משלכם ולפת
 
 ## ראו גם
 
-- [[03-fastai/02-is-it-a-bird|ציפור או לא]]: תבנית מוכנה להתחיל ממנה.
+- [[03-fastai/11-is-it-a-bird|ציפור או לא]]: תבנית מוכנה להתחיל ממנה.
 - [[01-foundations/06-data-and-generalization|הדאטה וההכללה]]: הטיות, Overfitting וחלוקת הדאטה.
-- [[03-fastai/04-choosing-a-model|בחירת מודל]]: אילו ארכיטקטורות לנסות.
+- [[03-fastai/13-choosing-a-model|בחירת מודל]]: אילו ארכיטקטורות לנסות.

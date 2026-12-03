@@ -1,7 +1,9 @@
 ---
 title: "סיווג בינארי עם נוירון אחד"
 group: "מימוש מאפס"
+topic: 4
 description: "סיווג מאפס: למה צריך סיגמואיד, הרשת, הגרדיאנט עם כלל השרשרת, בדיקה מול Autograd של PyTorch, ובחינת התוצאה עם דיוק ומטריצת בלבול."
+aliases: ["04-from-scratch/04-binary-classification"]
 ---
 
 עד עכשיו חזינו מספר. עכשיו רוצים **מחלקה**: 0 או 1. עדיין עם נוירון אחד, ועדיין עם [[01-foundations/03-the-learning-model|אותו מודל למידה]], רק ש-$Y = \{0, 1\}$.
@@ -12,9 +14,9 @@ description: "סיווג מאפס: למה צריך סיגמואיד, הרשת, �
 
 $$w_1x_1 + w_2x_2 + \dots + w_nx_n + b = \sum_i w_ix_i + b = w^Tx + b$$
 
-**לא.** הצירוף הלינארי מחזיר כל מספר ממשי, מ-$-\infty$ עד $\infty$, ואנחנו צריכים 0 או 1. צריך [[02-neural-networks/02-activation-functions|פונקציית אקטיבציה]] $\theta(w^Tx + b)$.
+**לא.** הצירוף הלינארי מחזיר כל מספר ממשי, מ-$-\infty$ עד $\infty$, ואנחנו צריכים 0 או 1. צריך [[02-neural-networks/08-activation-functions|פונקציית אקטיבציה]] $\theta(w^Tx + b)$.
 
-- **פונקציית המדרגה** $\text{sign}(w^Tx)$ מחזירה בדיוק החלטה, אבל [[02-neural-networks/02-activation-functions#2.3 פונקציית המדרגה, ולמה היא לא טובה|הנגזרת שלה 0]], ולכן [[04-from-scratch/01-gradient-descent|Gradient Descent]] לא יכול לעבוד איתה.
+- **פונקציית המדרגה** $\text{sign}(w^Tx)$ מחזירה בדיוק החלטה, אבל [[02-neural-networks/08-activation-functions#2.3 פונקציית המדרגה, ולמה היא לא טובה|הנגזרת שלה 0]], ולכן [[04-from-scratch/15-gradient-descent|Gradient Descent]] לא יכול לעבוד איתה.
 - **הסיגמואיד** $\sigma(w^Tx + b)$ מחזירה מספר בין 0 ל-1 (הסתברות), והיא גזירה. זו בדיוק [[01-foundations/04-regression-and-classification#4.3 רגרסיה לוגיסטית (Logistic Regression)|רגרסיה לוגיסטית]].
 
 ## 4.2 הרשת
@@ -55,7 +57,7 @@ class NetClassification:
 
 **הדאטה:** שני אשכולות (Clusters) של 50 נקודות במישור. אשכול אחד מקבל תווית 1 והשני תווית 0.
 
-**פונקציית הטעות:** עדיין [[04-from-scratch/01-gradient-descent#1.1 פונקציית הטעות: MSE|MSE]], בין ההסתברות שהרשת נתנה לתווית (0 או 1). בהמשך, ב-PyTorch, נעבור ל-Cross-Entropy, שמתאימה יותר לסיווג.
+**פונקציית הטעות:** עדיין [[04-from-scratch/15-gradient-descent#1.1 פונקציית הטעות: MSE|MSE]], בין ההסתברות שהרשת נתנה לתווית (0 או 1). בהמשך, ב-PyTorch, נעבור ל-Cross-Entropy, שמתאימה יותר לסיווג.
 
 ## 4.4 בחינת התוצאה: דיוק ומטריצת בלבול
 
@@ -85,7 +87,7 @@ def accuracy(X, Y, n):
 
 $$\frac{\partial L}{\partial w} = \frac{2}{N}\sum_i \underbrace{(\hat{y}_i - y_i)}_{\text{הטעות}} \cdot \underbrace{\hat{y}_i(1 - \hat{y}_i)}_{\sigma'(z_i)} \cdot x_i$$
 
-כאן מנצלים את [[02-neural-networks/02-activation-functions#2.4 הסיגמואיד|התכונה הנוחה של הסיגמואיד]], $\sigma' = \sigma(1 - \sigma)$: את $\hat{y}_i$ כבר חישבנו בדרך קדימה, אז הנגזרת לא דורשת שום חישוב חדש.
+כאן מנצלים את [[02-neural-networks/08-activation-functions#2.4 הסיגמואיד|התכונה הנוחה של הסיגמואיד]], $\sigma' = \sigma(1 - \sigma)$: את $\hat{y}_i$ כבר חישבנו בדרך קדימה, אז הנגזרת לא דורשת שום חישוב חדש.
 
 > [!example]- הקוד: הגרדיאנט הידני
 > ```python
@@ -115,7 +117,7 @@ $$\frac{\partial L}{\partial w} = \frac{2}{N}\sum_i \underbrace{(\hat{y}_i - y_i
 > ```
 > התוצאה במחברת: הגרדיאנט הידני `[0.6188, 0.4821]` והגרדיאנט של Autograd `[0.6188, 0.4821]`. **זהים.**
 
-מכאן והלאה, ב[[05-pytorch-networks/01-the-training-recipe|PyTorch]], כבר לא נחשב נגזרות ביד: `loss.backward()` יעשה את זה בשבילנו, לכל רשת.
+מכאן והלאה, ב[[05-pytorch-networks/20-the-training-recipe|PyTorch]], כבר לא נחשב נגזרות ביד: `loss.backward()` יעשה את זה בשבילנו, לכל רשת.
 
 ## 4.6 האימון והתוצאה
 
@@ -149,7 +151,7 @@ $$\frac{\partial L}{\partial w} = \frac{2}{N}\sum_i \underbrace{(\hat{y}_i - y_i
 
 ## ראו גם
 
-- [[02-neural-networks/02-activation-functions|פונקציות אקטיבציה]]: הסיגמואיד והנגזרת שלה.
+- [[02-neural-networks/08-activation-functions|פונקציות אקטיבציה]]: הסיגמואיד והנגזרת שלה.
 - [[01-foundations/04-regression-and-classification#4.3 רגרסיה לוגיסטית (Logistic Regression)|רגרסיה לוגיסטית]]: אותו מודל, כמושג.
-- [[05-pytorch-networks/01-the-training-recipe|מתכון האימון]]: סיווג עם רשת שלמה ו-Autograd.
-- [[04-from-scratch/05-vectorization|וקטוריזציה]]: למה כל החישובים כתובים כמכפלות מטריצות.
+- [[05-pytorch-networks/20-the-training-recipe|מתכון האימון]]: סיווג עם רשת שלמה ו-Autograd.
+- [[04-from-scratch/19-vectorization|וקטוריזציה]]: למה כל החישובים כתובים כמכפלות מטריצות.

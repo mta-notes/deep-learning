@@ -1,6 +1,7 @@
 ---
 title: "הדאטה וההכללה"
 group: "יסודות"
+topic: 1
 description: "המודל משקף את הדאטה ולא את המציאות, הכללה כמבחן האמיתי, Underfitting ו-Overfitting, וחלוקה ל-Training, Validation ו-Test."
 ---
 
@@ -57,13 +58,13 @@ description: "המודל משקף את הדאטה ולא את המציאות, ה
 | חלק | בעברית | בשביל מה |
 | --- | --- | --- |
 | **Training set** | סט אימון | עליו האלגוריתם מכוונן את המשקלים |
-| **Validation set** | סט אימות | בודקים עליו את המודל **במהלך** העבודה: משווים בין בחירות (ארכיטקטורה, [[04-from-scratch/03-hyperparameters\|קצב למידה, מספר אפוקים]]) ועוקבים אחרי Overfitting |
+| **Validation set** | סט אימות | בודקים עליו את המודל **במהלך** העבודה: משווים בין בחירות (ארכיטקטורה, [[04-from-scratch/17-hyperparameters\|קצב למידה, מספר אפוקים]]) ועוקבים אחרי Overfitting |
 | **Test set** | סט בדיקה | בודקים עליו **פעם אחת, בסוף**, כדי לקבל הערכה הוגנת על דאטה חדש לגמרי |
 
 > [!מלכודת] מלכודת
 > אם בוחרים את הגדרות המודל לפי התוצאה על ה-Test, הוא כבר לא "דאטה שהמודל לא ראה": בחרנו בדיוק את מה שעובד עליו. בשביל זה קיים ה-Validation.
 
-בפועל: Fastai שומרת בצד 20% מהדאטה לאימות (`RandomSplitter(valid_pct=0.2)`, ב[[03-fastai/03-datablock|DataBlock]]), ובמחברות של PyTorch מחלקים 80/20 עם `train_test_split` (ב[[05-pytorch-networks/01-the-training-recipe|מתכון האימון]]).
+בפועל: Fastai שומרת בצד 20% מהדאטה לאימות (`RandomSplitter(valid_pct=0.2)`, ב[[03-fastai/12-datablock|DataBlock]]), ובמחברות של PyTorch מחלקים 80/20 עם `train_test_split` (ב[[05-pytorch-networks/20-the-training-recipe|מתכון האימון]]).
 
 > [!אמלק] אמל"ק
 > - **המודל משקף את הדאטה, לא את המציאות.** דאטה מוטה ← מודל מוטה (סרגל במקום גידול, הטיה מגדרית, נתחי סלמון).
@@ -74,6 +75,6 @@ description: "המודל משקף את הדאטה ולא את המציאות, ה
 ## ראו גם
 
 - [[01-foundations/03-the-learning-model|מודל הלמידה]]: למה מזעור הטעות על הדאטה הוא רק קירוב.
-- [[04-from-scratch/03-hyperparameters|מה משפיע על התוצאה]]: עוד בחירות שמשפיעות על ההכללה.
-- [[03-fastai/05-exercise-1|תרגיל 1]]: כשבונים דאטהסט בעצמכם, כל זה נהיה מעשי.
-- [[05-pytorch-networks/02-mini-batches|Mini-batches]]: מעקב אחרי Train Loss מול Test Loss.
+- [[04-from-scratch/17-hyperparameters|מה משפיע על התוצאה]]: עוד בחירות שמשפיעות על ההכללה.
+- [[03-fastai/14-exercise-1|תרגיל 1]]: כשבונים דאטהסט בעצמכם, כל זה נהיה מעשי.
+- [[05-pytorch-networks/21-mini-batches|Mini-batches]]: מעקב אחרי Train Loss מול Test Loss.

@@ -1,7 +1,9 @@
 ---
 title: "רגרסיה עם נוירון אחד"
 group: "מימוש מאפס"
+topic: 4
 description: "מימוש מלא מאפס: דאטה סינתטי, נוירון אחד בלי אקטיבציה, אימון עם Gradient Descent, ואחר כך דאטה אמיתי של מחירי בתים עם 8 תכונות."
+aliases: ["04-from-scratch/02-linear-regression"]
 ---
 
 כל ששת המרכיבים של [[01-foundations/03-the-learning-model|מודל הלמידה]], בקוד, על הבעיה הכי פשוטה שיש: [[01-foundations/04-regression-and-classification#4.1 רגרסיה (Regression)|רגרסיה לינארית]] עם נוירון אחד.
@@ -11,7 +13,7 @@ description: "מימוש מלא מאפס: דאטה סינתטי, נוירון א
 | דאטה | 20 נקודות $(x, y)$ |
 | משפחת היפותזות | כל הישרים $wx + b$: נוירון אחד, בלי פונקציית אקטיבציה |
 | פונקציית טעות | MSE |
-| אלגוריתם | [[04-from-scratch/01-gradient-descent\|Gradient Descent]] |
+| אלגוריתם | [[04-from-scratch/15-gradient-descent\|Gradient Descent]] |
 
 ## 2.1 הדאטה
 
@@ -43,7 +45,7 @@ class NetRegression1D:
 
 ## 2.3 האימון והתוצאה
 
-מריצים את [[04-from-scratch/01-gradient-descent#1.4 לולאת האימון|לולאת האימון]] 500 epochs, עם קצב למידה $\text{lr} = 0.01$:
+מריצים את [[04-from-scratch/15-gradient-descent#1.4 לולאת האימון|לולאת האימון]] 500 epochs, עם קצב למידה $\text{lr} = 0.01$:
 
 > [!example]- הקוד המלא
 > ```python
@@ -88,7 +90,7 @@ $$\hat{Y} = X \cdot W + b$$
 
 $$\frac{\partial L}{\partial W} = \frac{-2}{N}(Y - \hat{Y})\,X$$
 
-למה זה עדיף על לולאה, ב[[04-from-scratch/05-vectorization|וקטוריזציה]].
+למה זה עדיף על לולאה, ב[[04-from-scratch/19-vectorization|וקטוריזציה]].
 
 > [!example]- הקוד: רגרסיה עם 8 תכונות
 > ```python
@@ -117,10 +119,10 @@ $$\frac{\partial L}{\partial W} = \frac{-2}{N}(Y - \hat{Y})\,X$$
 >     n_housing._b -= lr * db
 > ```
 > - `float64` (במקום ברירת המחדל `float32`) בשביל דיוק מספרי בחישובי המטריצות.
-> - `transpose` הופך את התוצאה לשורה, כדי שתתאים לצורה של `Y`. ו-`dw.view(...)` מחזיר את הגרדיאנט לצורה של `_w`. כל ההתעסקות הזו בצורות היא בדיוק [[04-from-scratch/05-vectorization#5.4 מלכודת: וקטורים חד-ממדיים|הנושא של וקטוריזציה]].
+> - `transpose` הופך את התוצאה לשורה, כדי שתתאים לצורה של `Y`. ו-`dw.view(...)` מחזיר את הגרדיאנט לצורה של `_w`. כל ההתעסקות הזו בצורות היא בדיוק [[04-from-scratch/19-vectorization#5.4 מלכודת: וקטורים חד-ממדיים|הנושא של וקטוריזציה]].
 
 > [!מלכודת] קצב הלמידה הזעיר
-> כדי שהאימון לא יתפוצץ, היה צריך קצב למידה של $10^{-7}$. הסיבה: התכונות בסדרי גודל שונים מאוד (`Population` באלפים, `AveRooms` סביב 5), ולכן גם הנגזרות. הפתרון המקובל הוא **לנרמל** את התכונות לפני האימון, כמו שעושים ב[[05-pytorch-networks/02-mini-batches|גרסת ה-PyTorch]] של אותה בעיה. מה קורה עם קצבי למידה אחרים, ב[[04-from-scratch/03-hyperparameters|מה משפיע על התוצאה]].
+> כדי שהאימון לא יתפוצץ, היה צריך קצב למידה של $10^{-7}$. הסיבה: התכונות בסדרי גודל שונים מאוד (`Population` באלפים, `AveRooms` סביב 5), ולכן גם הנגזרות. הפתרון המקובל הוא **לנרמל** את התכונות לפני האימון, כמו שעושים ב[[05-pytorch-networks/21-mini-batches|גרסת ה-PyTorch]] של אותה בעיה. מה קורה עם קצבי למידה אחרים, ב[[04-from-scratch/17-hyperparameters|מה משפיע על התוצאה]].
 
 > [!אמלק] אמל"ק
 > - **רגרסיה עם נוירון אחד** = $wx + b$, משקלים אקראיים בהתחלה, MSE, ו-Gradient Descent עם נגזרות שחישבנו ביד.
@@ -130,7 +132,7 @@ $$\frac{\partial L}{\partial W} = \frac{-2}{N}(Y - \hat{Y})\,X$$
 
 ## ראו גם
 
-- [[04-from-scratch/01-gradient-descent|Gradient Descent]]: מאיפה הנגזרות.
-- [[04-from-scratch/03-hyperparameters|מה משפיע על התוצאה]]: אותו מודל, עם קצבי למידה ומספרי epochs שונים.
-- [[05-pytorch-networks/02-mini-batches|Mini-batches ורגרסיה]]: אותו דאטהסט, עם רשת שלמה ב-PyTorch.
+- [[04-from-scratch/15-gradient-descent|Gradient Descent]]: מאיפה הנגזרות.
+- [[04-from-scratch/17-hyperparameters|מה משפיע על התוצאה]]: אותו מודל, עם קצבי למידה ומספרי epochs שונים.
+- [[05-pytorch-networks/21-mini-batches|Mini-batches ורגרסיה]]: אותו דאטהסט, עם רשת שלמה ב-PyTorch.
 - [[01-foundations/04-regression-and-classification|רגרסיה וסיווג]]: רגרסיה, כמושג.

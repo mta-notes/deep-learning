@@ -1,10 +1,12 @@
 ---
 title: "מתכון האימון ב-PyTorch"
 group: "רשתות ב-PyTorch"
+topic: 5
 description: "מה PyTorch עושה במקומנו: nn.Module, nn.Linear, Autograd ואופטימייזר. הכנת הדאטה, רשת MLP, ולולאת האימון בארבעה צעדים, על דאטהסט Iris."
+aliases: ["05-pytorch-networks/01-the-training-recipe"]
 ---
 
-ב[[04-from-scratch/01-gradient-descent|מימוש מאפס]] כתבנו הכול ביד: המשקלים, הנגזרות והעדכון. PyTorch עושה את אותו הדבר בדיוק, אבל אוטומטית, ולכל רשת, בכל גודל.
+ב[[04-from-scratch/15-gradient-descent|מימוש מאפס]] כתבנו הכול ביד: המשקלים, הנגזרות והעדכון. PyTorch עושה את אותו הדבר בדיוק, אבל אוטומטית, ולכל רשת, בכל גודל.
 
 ## 1.1 מה מתחלף במה
 
@@ -23,7 +25,7 @@ description: "מה PyTorch עושה במקומנו: nn.Module, nn.Linear, Autogr
 הכנת הדאטה, בשלושה צעדים:
 
 1. **חלוקה:** 80% אימון (120 פרחים) ו-20% בדיקה (30), עם `stratify=y`, כדי שהיחס בין שלושת הסוגים יהיה זהה בשני החלקים.
-2. **נרמול (Standardization):** `StandardScaler` מביא כל תכונה לממוצע 0 וסטיית תקן 1. זה עוזר לאימון להתכנס מהר, ופותר את בעיית [[04-from-scratch/02-linear-regression#2.4 דאטה אמיתי: מחירי בתים|התכונות בסדרי גודל שונים]].
+2. **נרמול (Standardization):** `StandardScaler` מביא כל תכונה לממוצע 0 וסטיית תקן 1. זה עוזר לאימון להתכנס מהר, ופותר את בעיית [[04-from-scratch/16-linear-regression#2.4 דאטה אמיתי: מחירי בתים|התכונות בסדרי גודל שונים]].
 3. **המרה לטנזורים:** התכונות כ-`float32`, והתוויות כ-`long` (מספרים שלמים), כי זה מה ש-`CrossEntropyLoss` מצפה לקבל.
 
 > [!מלכודת] דליפת מידע (Data Leakage)
@@ -59,7 +61,7 @@ description: "מה PyTorch עושה במקומנו: nn.Module, nn.Linear, Autogr
 ## 1.3 הרשת: MLP
 
 > [!הגדרה] MLP (Multi-Layer Perceptron)
-> [[02-neural-networks/01-from-neuron-to-network|רשת Feed-Forward]] עם כמה שכבות `Linear`, ופונקציית אקטיבציה לא לינארית ביניהן.
+> [[02-neural-networks/07-from-neuron-to-network|רשת Feed-Forward]] עם כמה שכבות `Linear`, ופונקציית אקטיבציה לא לינארית ביניהן.
 
 ```mermaid
 flowchart LR
@@ -88,9 +90,9 @@ model = SimpleMLP(input_dim=4, hidden_dim1=16, hidden_dim2=8, output_dim=3)
 ```
 
 - יורשים מ-`nn.Module`, ומגדירים שני דברים: **השכבות** (ב-`__init__`) ו**איך המידע זורם** ביניהן (ב-`forward`).
-- בשכבות הנסתרות יש **ReLU**, כדי שהרשת [[02-neural-networks/02-activation-functions#2.2 למה צריך אותה?|לא תקרוס לשכבה לינארית אחת]].
+- בשכבות הנסתרות יש **ReLU**, כדי שהרשת [[02-neural-networks/08-activation-functions#2.2 למה צריך אותה?|לא תקרוס לשכבה לינארית אחת]].
 - בשכבת הפלט **אין** אקטיבציה. יוצאים שלושה מספרים, **Logits**: ציון לכל סוג. הגבוה ביותר הוא התחזית.
-- לרשת הזו יש [[02-neural-networks/01-from-neuron-to-network#1.4 בקוד|243 פרמטרים]].
+- לרשת הזו יש [[02-neural-networks/07-from-neuron-to-network#1.4 בקוד|243 פרמטרים]].
 
 ## 1.4 פונקציית טעות ואופטימייזר
 
@@ -100,7 +102,7 @@ optimizer = optim.Adam(model.parameters(), lr=0.01)
 ```
 
 - **`CrossEntropyLoss` (אנטרופיה צולבת):** פונקציית הטעות המתאימה לסיווג רב-מחלקתי. היא הופכת את ה-Logits להסתברויות (Softmax) בפנים, ומענישה לפי כמה הסתברות המודל נתן לתשובה הנכונה. זו עוד [[01-foundations/03-the-learning-model#3.3 מה בעצם ממזערים?|דרך למדוד מרחק]], שמתאימה לסיווג יותר מ-MSE.
-- **`Adam`:** אופטימייזר, גרסה משופרת של [[04-from-scratch/01-gradient-descent|Gradient Descent]], שמתאים את גודל הצעד לכל משקל בנפרד. מקבל את כל המשקלים של המודל (`model.parameters()`) ואת קצב הלמידה.
+- **`Adam`:** אופטימייזר, גרסה משופרת של [[04-from-scratch/15-gradient-descent|Gradient Descent]], שמתאים את גודל הצעד לכל משקל בנפרד. מקבל את כל המשקלים של המודל (`model.parameters()`) ואת קצב הלמידה.
 
 ## 1.5 לולאת האימון: ארבעה צעדים
 
@@ -161,7 +163,7 @@ for epoch in range(1, epochs + 1):
 
 ## ראו גם
 
-- [[04-from-scratch/04-binary-classification|סיווג בינארי מאפס]]: אותו דבר, עם נגזרות ביד.
-- [[05-pytorch-networks/02-mini-batches|Mini-batches]]: אותו מתכון, עם אצוות ורגרסיה.
-- [[05-pytorch-networks/03-mnist|MNIST]]: אותו מתכון, על תמונות.
-- [[03-fastai/01-fastai-and-pytorch|Fastai ו-PyTorch]]: מה Fastai מסתירה מעל השכבה הזו.
+- [[04-from-scratch/18-binary-classification|סיווג בינארי מאפס]]: אותו דבר, עם נגזרות ביד.
+- [[05-pytorch-networks/21-mini-batches|Mini-batches]]: אותו מתכון, עם אצוות ורגרסיה.
+- [[05-pytorch-networks/22-mnist|MNIST]]: אותו מתכון, על תמונות.
+- [[03-fastai/10-fastai-and-pytorch|Fastai ו-PyTorch]]: מה Fastai מסתירה מעל השכבה הזו.

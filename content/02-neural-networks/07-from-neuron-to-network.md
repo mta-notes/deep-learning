@@ -1,7 +1,9 @@
 ---
 title: "מנוירון לרשת"
 group: "רשתות נוירונים"
+topic: 2
 description: "איך מחברים נוירונים לרשת, שכבות קלט, נסתרות ופלט, רשת עמוקה, וארכיטקטורות שונות."
+aliases: ["02-neural-networks/01-from-neuron-to-network"]
 ---
 
 רשת נוירונים היא לא יצור חדש: היא עוד **משפחת היפותזות**, פשוט עשירה בהרבה מנוירון בודד. בכל השאר, [[01-foundations/03-the-learning-model|מודל הלמידה]] נשאר אותו דבר.
@@ -42,7 +44,7 @@ $$\beta_6 \,\text{Sign}(\beta_3 x_1 + \beta_4 x_2 + \beta_5) + \beta_7 \,\text{S
 >
 > רשת עם שכבה נסתרת אחת מחשבת פונקציה מהצורה
 > $$f(x) = \theta\big(W_2 \cdot \theta(W_1 x + b_1) + b_2\big)$$
-> כאשר $W_1, W_2$ הן מטריצות המשקלים של השכבות, $b_1, b_2$ ההטיות, ו-$\theta$ [[02-neural-networks/02-activation-functions|פונקציית האקטיבציה]].
+> כאשר $W_1, W_2$ הן מטריצות המשקלים של השכבות, $b_1, b_2$ ההטיות, ו-$\theta$ [[02-neural-networks/08-activation-functions|פונקציית האקטיבציה]].
 
 ```mermaid
 flowchart LR
@@ -73,16 +75,16 @@ flowchart LR
 | --- | --- | --- |
 | **Feed-Forward (FF)**, רשת הזנה קדימה | מהקלט לפלט, שכבה אחרי שכבה, בלי לולאות | נתונים טבלאיים, סיווג פשוט |
 | **RNN**, רשת חוזרת (Recurrent) | יש לולאה: הפלט של צעד אחד נכנס לצעד הבא | סדרות, טקסט |
-| **Transformers** | מנגנון תשומת לב (Attention) שמקשר בין כל חלקי הקלט | הבסיס של [[02-neural-networks/03-llm\|מודלי השפה]] |
+| **Transformers** | מנגנון תשומת לב (Attention) שמקשר בין כל חלקי הקלט | הבסיס של [[02-neural-networks/09-llm\|מודלי השפה]] |
 
-בחלק הזה של הקורס עובדים עם רשתות Feed-Forward. רשתות קונבולוציה (CNN) מופיעות לראשונה ב[[05-pytorch-networks/03-mnist|MNIST]], ו-Transformers יגיעו בהמשך הקורס.
+בחלק הזה של הקורס עובדים עם רשתות Feed-Forward. רשתות קונבולוציה (CNN) מופיעות לראשונה ב[[05-pytorch-networks/22-mnist|MNIST]], ו-Transformers יגיעו בהמשך הקורס.
 
 ## 1.4 בקוד
 
 ב-PyTorch, שכבה שלמה היא שורה אחת: `nn.Linear(4, 16)` היא שכבה שמקבלת 4 מספרים ומוציאה 16. בתוכה יושבות מטריצת משקלים $4 \times 16$ ו-16 הטיות.
 
 > [!example]- כמה פרמטרים יש ברשת?
-> הרשת של [[05-pytorch-networks/01-the-training-recipe|Iris]]: 4 קלטים, שכבה נסתרת של 16, שכבה נסתרת של 8, ו-3 פלטים.
+> הרשת של [[05-pytorch-networks/20-the-training-recipe|Iris]]: 4 קלטים, שכבה נסתרת של 16, שכבה נסתרת של 8, ו-3 פלטים.
 >
 > | שכבה | משקלים | הטיות | סה"כ |
 > | --- | --- | --- | --- |
@@ -101,7 +103,7 @@ flowchart LR
 
 ## ראו גם
 
-- [[02-neural-networks/02-activation-functions|פונקציות אקטיבציה]]: מה זה ה-$\theta$ בנוסחה, ולמה בלעדיו כל השכבות קורסות לשכבה אחת.
+- [[02-neural-networks/08-activation-functions|פונקציות אקטיבציה]]: מה זה ה-$\theta$ בנוסחה, ולמה בלעדיו כל השכבות קורסות לשכבה אחת.
 - [[01-foundations/05-representation|עניין הייצוג]]: שכבות שלומדות ייצוג.
-- [[05-pytorch-networks/01-the-training-recipe|מתכון האימון]]: רשת כזו, בקוד מלא.
-- [[03-fastai/04-choosing-a-model|בחירת מודל]]: ארכיטקטורות מוכנות לתמונות.
+- [[05-pytorch-networks/20-the-training-recipe|מתכון האימון]]: רשת כזו, בקוד מלא.
+- [[03-fastai/13-choosing-a-model|בחירת מודל]]: ארכיטקטורות מוכנות לתמונות.

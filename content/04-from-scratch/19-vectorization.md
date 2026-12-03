@@ -1,7 +1,9 @@
 ---
 title: "וקטוריזציה ו-Broadcasting"
 group: "מימוש מאפס"
+topic: 4
 description: "למה לא כותבים לולאות: וקטוריזציה ופי 100 עד פי 7,000 מהירות. @ מול *, Broadcasting, המלכודת של וקטורים חד-ממדיים, וטיפים למימוש נכון."
+aliases: ["04-from-scratch/05-vectorization"]
 ---
 
 בכל המימושים מאפס, החישובים נכתבו כ**פעולות על מערכים שלמים** (`x @ w`, `y - preds`) ולא כלולאות על הדוגמאות. העמוד הזה מסביר למה, ואיפה זה יכול להפיל.
@@ -105,7 +107,7 @@ a @ b.T     # ValueError: mismatch in its core dimension
 > 1. **אל תשתמשו במערכים חד-ממדיים.** במקום `np.random.randn(5)` (צורה `(5,)`), כתבו `np.random.randn(5, 1)` (וקטור עמודה) או `np.random.randn(1, 5)` (וקטור שורה).
 > 2. **בדקו צורות תוך כדי:** `assert(a.shape == (5, 1))`.
 > 3. **השתמשו ב-`reshape`** כדי לקבוע צורה במפורש: `a = a.reshape((5, 1))`.
-> 4. **שימו לב לטיפוסים (dtype).** ב-PyTorch, כפל של `float64` ב-`float32` נכשל (`RuntimeError: expected both vectors to have same dtype`). NumPy, לעומת זאת, ממיר בשקט (`float64 @ int32` עובד ונותן `10.0`). בגלל זה הרשת של [[04-from-scratch/04-binary-classification#4.2 הרשת|הסיווג]] ממירה את הקלט לטיפוס של המשקלים.
+> 4. **שימו לב לטיפוסים (dtype).** ב-PyTorch, כפל של `float64` ב-`float32` נכשל (`RuntimeError: expected both vectors to have same dtype`). NumPy, לעומת זאת, ממיר בשקט (`float64 @ int32` עובד ונותן `10.0`). בגלל זה הרשת של [[04-from-scratch/18-binary-classification#4.2 הרשת|הסיווג]] ממירה את הקלט לטיפוס של המשקלים.
 
 > [!אמלק] אמל"ק
 > - **וקטוריזציה:** פעולה על מערך שלם במקום לולאה. פי 100 מהיר יותר בחיבור, ופי אלפים בכפל מטריצות.
@@ -115,6 +117,6 @@ a @ b.T     # ValueError: mismatch in its core dimension
 
 ## ראו גם
 
-- [[04-from-scratch/02-linear-regression#2.4 דאטה אמיתי: מחירי בתים|רגרסיה עם 8 תכונות]]: $\hat{Y} = XW + b$ בפועל, עם `transpose` ו-`view`.
-- [[04-from-scratch/04-binary-classification|סיווג בינארי]]: גרדיאנט שכתוב כולו כמכפלות מטריצות.
-- [[05-pytorch-networks/02-mini-batches|Mini-batches]]: אצוות של דוגמאות, שעוברות ברשת בבת אחת.
+- [[04-from-scratch/16-linear-regression#2.4 דאטה אמיתי: מחירי בתים|רגרסיה עם 8 תכונות]]: $\hat{Y} = XW + b$ בפועל, עם `transpose` ו-`view`.
+- [[04-from-scratch/18-binary-classification|סיווג בינארי]]: גרדיאנט שכתוב כולו כמכפלות מטריצות.
+- [[05-pytorch-networks/21-mini-batches|Mini-batches]]: אצוות של דוגמאות, שעוברות ברשת בבת אחת.

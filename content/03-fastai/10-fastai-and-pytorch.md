@@ -1,7 +1,9 @@
 ---
 title: "Fastai, PyTorch ו-Jupyter"
 group: "Fastai"
+topic: 3
 description: "גישת Top-down של הקורס, שכבות הכלים מ-PyTorch ועד Fastai, למה Fastai, ועבודה ב-Jupyter Notebook."
+aliases: ["03-fastai/01-fastai-and-pytorch"]
 ---
 
 ## 1.1 מלמעלה למטה (Top-down)
@@ -18,7 +20,7 @@ flowchart BT
     D --> E["Applications<br/>NLP, vision, …"]
 ```
 
-הקורס מתחיל למעלה, ב-Fastai ([[03-fastai/02-is-it-a-bird|המודל הראשון]]), ויורד: ל[[04-from-scratch/01-gradient-descent|מימוש מאפס]] עם טנזורים, ול[[05-pytorch-networks/01-the-training-recipe|רשתות ב-PyTorch]].
+הקורס מתחיל למעלה, ב-Fastai ([[03-fastai/11-is-it-a-bird|המודל הראשון]]), ויורד: ל[[04-from-scratch/15-gradient-descent|מימוש מאפס]] עם טנזורים, ול[[05-pytorch-networks/20-the-training-recipe|רשתות ב-PyTorch]].
 
 ## 1.2 Fastai מעל PyTorch
 
@@ -70,6 +72,6 @@ flowchart BT
 
 ## ראו גם
 
-- [[03-fastai/02-is-it-a-bird|ציפור או לא]]: המודל הראשון ב-Fastai.
-- [[05-pytorch-networks/01-the-training-recipe|מתכון האימון]]: אותה למידה, בשכבה של PyTorch.
-- [[04-from-scratch/01-gradient-descent|Gradient Descent]]: השכבה הכי נמוכה, ממומשת ביד.
+- [[03-fastai/11-is-it-a-bird|ציפור או לא]]: המודל הראשון ב-Fastai.
+- [[05-pytorch-networks/20-the-training-recipe|מתכון האימון]]: אותה למידה, בשכבה של PyTorch.
+- [[04-from-scratch/15-gradient-descent|Gradient Descent]]: השכבה הכי נמוכה, ממומשת ביד.
