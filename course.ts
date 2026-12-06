@@ -14,12 +14,7 @@ const site = await createSite({
   color: "#7e22ce",
 
   hero: {
-    eyebrow: "סיכומי הקורס, סמסטר א' תשפ\"ז",
-    title: "למידה עמוקה,",
-    titleAccent: "מלמעלה למטה.",
     lead: "מהנוירון של רוזנבלט, דרך מודל הלמידה ועניין הייצוג, ועד אימון מודלים ב-Fastai ומימוש Gradient Descent מאפס. כל המושגים, עם קישורים ביניהם.",
-    primary: { text: "להתחיל לקרוא" },
-    secondary: { text: "הקוד ב-GitHub", href: `https://github.com/${repository}`, icon: "github" },
   },
 })
 
