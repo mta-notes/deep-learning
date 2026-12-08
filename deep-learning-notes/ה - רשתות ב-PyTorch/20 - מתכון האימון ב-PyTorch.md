@@ -14,7 +14,7 @@ description: "מה PyTorch עושה במקומנו: nn.Module, nn.Linear, Autogr
 | `self._w`, `self._b` | `nn.Linear(in, out)` | שכבה שלמה: מטריצת משקלים והטיות |
 | `x @ self._w + self._b` | `model(x)` | Forward |
 | `mse(preds, y)` | `nn.MSELoss()`, `nn.CrossEntropyLoss()` | פונקציית הטעות |
-| נוסחת `dw` שגזרנו ביד | `loss.backward()` | **Autograd** מחשב את כל הנגזרות |
+| נוסחת `dw` שגזרנו ביד | `loss.backward()` | **[[ו - PyTorch מבפנים/24 - Autograd והגרף החישובי\|Autograd]]** מחשב את כל הנגזרות |
 | `w -= lr * dw` | `optimizer.step()` | עדכון המשקלים |
 
 ## 1.2 הדאטה: Iris
@@ -166,3 +166,4 @@ for epoch in range(1, epochs + 1):
 - [[ה - רשתות ב-PyTorch/21 - Mini-batches ורגרסיה|Mini-batches]]: אותו מתכון, עם אצוות ורגרסיה.
 - [[ה - רשתות ב-PyTorch/22 - MNIST — MLP מול CNN|MNIST]]: אותו מתכון, על תמונות.
 - [[ג - Fastai/10 - Fastai, PyTorch ו-Jupyter|Fastai ו-PyTorch]]: מה Fastai מסתירה מעל השכבה הזו.
+- [[ו - PyTorch מבפנים/23 - טנזורים|PyTorch מבפנים]]: מה עומד מאחורי כל שורה במתכון, מהטנזורים ועד שמירת המודל.
