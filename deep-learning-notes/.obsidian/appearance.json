@@ -2,9 +2,9 @@
   "cssTheme": "",
   "showRibbon": true,
   "enabledCssSnippets": [
-    "math-rtl-fix",
     "RTL mermaid",
     "RTL in callout",
+    "math-rtl-fix",
     "force-rtl-text"
   ]
 }
