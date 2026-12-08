@@ -3,7 +3,7 @@ title: למידה עמוקה
 description: סיכומי הקורס למידה עמוקה (Deep Learning), סמסטר א' תשפ"ז, אצל ראיד סעאבנה.
 ---
 
-סיכומי הקורס **למידה עמוקה (Deep Learning)**, סמסטר א' תשפ"ז, אצל ראיד סעאבנה. הסיכומים נכתבו מתוך המצגות, התמלולים והמחברות של הקורס. כרגע יש כאן את **החלק הראשון** של הקורס, ושאר החלקים יתווספו בהמשך.
+סיכומי הקורס **למידה עמוקה (Deep Learning)**, סמסטר א' תשפ"ז, אצל ראיד סעאבנה. הסיכומים נכתבו מתוך המצגות, התמלולים והמחברות של הקורס. כרגע יש כאן את **החלק הראשון** של הקורס ואת **תחילת החלק השני**: PyTorch מבפנים ורשתות קונבולוציה. שאר החלקים יתווספו בהמשך.
 
 ## הסיפור בקצרה
 
@@ -20,6 +20,9 @@ flowchart TD
     E --> G["Fastai:<br/>מודל אמיתי בכמה שורות"]
     E --> H["מימוש מאפס:<br/>Loss, Gradient Descent"]
     H --> I["PyTorch:<br/>אותו דבר, אוטומטית"]
+    I --> J["PyTorch מבפנים:<br/>טנזורים, Autograd, שכבות, דאטה"]
+    F --> K["רשתות קונבולוציה:<br/>רשת ששומרת על מבנה התמונה"]
+    J --> K
 ```
 
 ## מה יש כאן
@@ -29,6 +32,8 @@ flowchart TD
 3. **Fastai.** [[03-fastai/10-fastai-and-pytorch|הכלים]], [[03-fastai/11-is-it-a-bird|המודל הראשון]], [[03-fastai/12-datablock|DataBlock]], [[03-fastai/13-choosing-a-model|בחירת מודל]] ו[[03-fastai/14-exercise-1|תרגיל 1]].
 4. **מימוש מאפס.** [[04-from-scratch/15-gradient-descent|Gradient Descent]], [[04-from-scratch/16-linear-regression|רגרסיה עם נוירון אחד]], [[04-from-scratch/17-hyperparameters|מה משפיע על התוצאה]], [[04-from-scratch/18-binary-classification|סיווג בינארי]] ו[[04-from-scratch/19-vectorization|וקטוריזציה]].
 5. **רשתות ב-PyTorch.** [[05-pytorch-networks/20-the-training-recipe|מתכון האימון]], [[05-pytorch-networks/21-mini-batches|Mini-batches]] ו[[05-pytorch-networks/22-mnist|MNIST]].
+6. **PyTorch מבפנים.** [[06-pytorch-internals/23-tensors|טנזורים]], [[06-pytorch-internals/24-autograd|Autograd והגרף החישובי]], [[06-pytorch-internals/25-building-blocks|אבני הבניין של רשת]] ו[[06-pytorch-internals/26-data-to-checkpoint|מהדאטה עד מודל שמור]].
+7. **רשתות קונבולוציה.** [[07-cnn/27-why-cnn|למה רשת מיוחדת לתמונות]], [[07-cnn/28-convolution|פעולת הקונבולוציה]], [[07-cnn/29-hyperparameters|גודל, צעד וריפוד]], [[07-cnn/30-layers-and-structure|Pooling, BatchNorm ומבנה הרשת]], [[07-cnn/31-learning|איך CNN לומדת]], [[07-cnn/32-code|CNN בקוד]] ו[[07-cnn/33-architectures|ארכיטקטורות מפורסמות]].
 
 ## איך לקרוא
 
