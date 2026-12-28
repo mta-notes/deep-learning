@@ -109,9 +109,9 @@ optimizer = optim.Adam(model.parameters(), lr=0.01)
 
 ```mermaid
 flowchart LR
-    Z["1. zero_grad<br/>איפוס נגזרות"] --> F["2. Forward<br/>predictions = model(X)"]
-    F --> L["3. Loss + Backward<br/>loss.backward()"]
-    L --> S["4. Step<br/>optimizer.step()"]
+    Z["1\. zero_grad<br/>איפוס נגזרות"] --> F["2\. Forward<br/>predictions = model(X)"]
+    F --> L["3\. Loss + Backward<br/>loss.backward()"]
+    L --> S["4\. Step<br/>optimizer.step()"]
     S -->|"epoch הבא"| Z
 ```
 
